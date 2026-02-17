@@ -1,4 +1,4 @@
-# Animation Skill (GSAP)
+# GSAP Animations Skill
 
 When this skill is invoked, you MUST ask the user clarifying questions before writing any animation code. Use the AskUserQuestion tool to gather requirements.
 
